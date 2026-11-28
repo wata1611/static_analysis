@@ -1,0 +1,14 @@
+version: 2
+updates:
+  # Maven の依存関係（pom.xml）
+  - package-ecosystem: maven
+    directory: /demo-app        # pom.xml がある場所
+    schedule:
+      interval: daily           # 毎日チェックする（weekly / monthly も可）
+    open-pull-requests-limit: 5 # 同時に開く PR の上限
+
+  # GitHub Actions のバージョン（.github/workflows/*.yml の uses: の行）
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
