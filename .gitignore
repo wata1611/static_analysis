@@ -1,0 +1,18 @@
+# ===== CodeQL =====
+# データベース（ローカルで何度でも作り直せる・サイズが大きい）
+*-db/
+# 解析結果（CI では GitHub の Security タブで見る）
+results.csv
+*.sarif
+# クエリパックのキャッシュ
+.codeql/
+
+# ===== Java / Maven =====
+target/
+*.class
+
+# ===== エディタ・OS =====
+.idea/
+*.iml
+.vscode/
+.DS_Store
