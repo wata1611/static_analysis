@@ -23,9 +23,9 @@ public class UserService {
         Runtime.getRuntime().exec("ping -c 1 " + host);
     }
 
-    // バグ3: 文字列を == で比較している
+    // バグ3（修正済み）: 文字列は == ではなく equals で比較する
     public boolean isAdmin(String role) {
-        return role == "admin";
+        return "admin".equals(role);
     }
 
     // バグ4: リソースリーク（例外時に close されない）
