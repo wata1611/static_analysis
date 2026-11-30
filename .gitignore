@@ -16,3 +16,6 @@ target/
 *.iml
 .vscode/
 .DS_Store
+
+# ===== 外部ツール（バイナリはコミットしない）=====
+tools/
